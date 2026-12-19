@@ -26,7 +26,9 @@ The website offers an anime browsing experience with a simple interface designed
 
 ## Website
 
-🌐 https://aniwatchtv.ro/
+![AniwatchTV Homepage](aniwatchtv.png)
+
+🌐 Official Website: https://aniwatchtv.ro/
 
 ## Compatibility
 
